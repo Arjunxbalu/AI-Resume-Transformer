@@ -137,15 +137,3 @@ This project is for **educational purposes**.
 ## Author
 
 **Arjun Krishna B S**
-
----
-
-If you want, I can also help you make a **better GitHub repo like a professional AI project** by adding:
-
-* `requirements.txt`
-* `.gitignore`
-* **better folder structure**
-* **cool GitHub badges**
-* **project screenshots**
-
-Just tell me 👍
